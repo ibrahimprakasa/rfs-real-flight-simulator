@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* --- General Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0d1117; /* GitHub Dark Background */
+    color: #c9d1d9;
+    line-height: 1.7;
+}
+
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- Header --- */
+header {
+    text-align: center;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #30363d;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    border-radius: 22px;
+    margin-bottom: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    color: #58a6ff; /* GitHub Link Blue */
+    margin-bottom: 10px;
+}
+
+/* --- Hero Section --- */
+.hero {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.thumbnail {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #30363d;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+.tagline {
+    font-size: 1.3rem;
+    color: #8b949e;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.download-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #2ea043, #34d058); /* Green Gradient */
+    color: #ffffff;
+    padding: 22px 55px;
+    font-size: 1.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 6px 25px rgba(46, 160, 67, 0.4);
+    transition: all 0.3s ease-in-out;
+}
+
+.download-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(52, 208, 88, 0.5);
+}
+
+.file-info {
+    margin-top: 25px;
+    color: #8b949e;
+}
+
+.file-info span {
+    margin: 0 12px;
+}
+
+/* --- Content Sections --- */
+.content-section {
+    padding: 30px 10px;
+    border-bottom: 1px solid #30363d;
+}
+
+.content-section:last-of-type {
+    border-bottom: none;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #58a6ff;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #c9d1d9;
+}
+
+ul, ol {
+    padding-left: 25px;
+}
+
+ul li, ol li {
+    margin-bottom: 12px;
+}
+
+strong {
+    color: #a5d6ff;
+}
+
+/* --- FAQ Section --- */
+.faq-item {
+    background-color: #161b22;
+    padding: 20px;
+    border-left: 4px solid #58a6ff;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.25rem;
+    color: #f0f6fc;
+    margin-bottom: 5px;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+    color: #8b949e;
+    font-size: 0.9rem;
+    background-color: #161b22;
+    border-top: 1px solid #30363d;
+}
+
+footer .disclaimer {
+    font-size: 0.8rem;
+    color: #6e7681;
+    margin-top: 8px;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 1.9rem;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+
+    .download-btn {
+        font-size: 1.5rem;
+        padding: 18px 45px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
